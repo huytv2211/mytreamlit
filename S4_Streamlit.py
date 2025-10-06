@@ -1,5 +1,5 @@
 import streamlit as st
-from fact import fact
+#from fact import fact
 
 def fact(n):
     if n == 0 or n == 1:
@@ -15,4 +15,5 @@ def main():
         st.write(f"the factorial of {number} is {result}")
         st.balloons()
 if __name__ == "__main__":
+
     main()
